@@ -105,6 +105,23 @@ The objective of this project is to develop a simple healthcare support applicat
 - Improve medicine tracking and reporting.
 - Enhance the dashboard and user experience.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Medicine
+![Add Medicine](screenshots/add_medicine.png)
+
+### Medicine Schedule
+![Medicine Schedule](screenshots/medicine_schedule.png)
+
+### Notification
+![Notification](screenshots/notifications.png)
+
+### Medicine History
+![Medicine History](screenshots/medicine_history.png)
+
 ## Developer
 
 **Sakshi Mandar Kapre**
