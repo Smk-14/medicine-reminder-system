@@ -120,7 +120,7 @@ The objective of this project is to develop a simple healthcare support applicat
 ![Notification](screenshots/notifications.png)
 
 ### Medicine History
-![Medicine History](screenshots/medicine_history.png)
+![Medicine History](screenshots/medcine_history.png)
 
 ## Developer
 
